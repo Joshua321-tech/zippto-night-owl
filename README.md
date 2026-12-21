@@ -50,10 +50,8 @@ python -m unittest test_analysis -v
 
 Repository: https://github.com/Joshua321-tech/zippto-night-owl
 
-The public dashboard URL will be added here after the Streamlit Community Cloud deployment completes. To deploy:
+Live dashboard: https://zippto-night-owl-gwy6zbyjtkpwiehrplbxwf.streamlit.app
 
-1. In Streamlit Community Cloud, create an app from this repository's `main` branch and set the main file to `app.py`.
-2. Keep the default dependency file, `requirements.txt`, and deploy.
-3. Open the public dashboard URL and verify it loads before submitting both links.
+The public Streamlit Community Cloud app is deployed from the repository's `main` branch with `app.py` as the entry point. The app rebuilds cleaned data from `dataset.zip` when its local cache is absent.
 
 The supplied source dataset is included as `dataset.zip`. If competition rules prohibit redistributing the supplied data, remove the archive from the public repo and configure a permitted data source before deployment; never commit secrets.
