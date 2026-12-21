@@ -1,0 +1,19 @@
+{
+  "raw_rows": 340249,
+  "unique_order_ids": 336547,
+  "duplicate_rows_removed": 3702,
+  "exact_duplicate_rows": 1133,
+  "utc_rows": 102224,
+  "utc_night_classification_changes": 17710,
+  "city_rows_normalized": 102359,
+  "test_rows": 900,
+  "delivered_orders": 316981,
+  "delivered_before_test_removal": 317851,
+  "refund_rows_after_dedup": 10005,
+  "unmatched_refund_rows": 0,
+  "night_store_nights": 896,
+  "night_store_cost_total": 2060800.0,
+  "night_store_cost_unallocated": 0.0,
+  "analysis_end_date": "2026-11-22",
+  "night_store_allocation_method": "2300 INR per night-enabled store-night. For store-nights with orders, allocate over that store-night's delivered night orders. For zero-order store-nights, allocate within the same city-week over its delivered night orders; if the city-week has none, allocate across that city's launch-period night orders. Any city with no night orders retains the expense as unallocated overhead."
+}

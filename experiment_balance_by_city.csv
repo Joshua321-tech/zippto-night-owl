@@ -1,0 +1,9 @@
+city,experiment_group,assigned_users,city_chi_square_p_value
+Bengaluru,control,7119,0.4924894781041237
+Bengaluru,free_delivery,7255,0.4924894781041237
+Gurugram,control,3798,0.4924894781041237
+Gurugram,free_delivery,3729,0.4924894781041237
+Hyderabad,control,3731,0.4924894781041237
+Hyderabad,free_delivery,3727,0.4924894781041237
+Mumbai,control,6254,0.4924894781041237
+Mumbai,free_delivery,6387,0.4924894781041237

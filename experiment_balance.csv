@@ -1,0 +1,4 @@
+check,control,free_delivery,statistic,p_value,interpretation
+Assignment counts,20902.0,21098.0,,,Counts are close to a 50/50 split; this alone does not establish balance.
+Customer city distribution,20902.0,21098.0,,0.4924894781041237,Pearson chi-square test across city by assigned group.
+Signup tenure at assignment (days),256.56879724428285,253.61716750402883,-0.02554993072266113,0.008847049709197698,Statistic is standardized mean difference; Welch two-sample t-test p-value.

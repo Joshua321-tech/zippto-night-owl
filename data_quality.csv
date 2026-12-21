@@ -1,0 +1,14 @@
+issue,rows_before,affected_rows,rows_after,resolution
+Raw rows,340249,340249,340249,Input row count; no transformation.
+Repeated order IDs,340249,3702,336547,Keep one canonical record per order_id after normalizing city and IST timestamp. All repeated IDs agree on transaction fields.
+Exact full-row duplicates (subset of repeated IDs),340249,1133,339116,Reported as a diagnostic only; not subtracted separately from repeated order IDs.
+Non-canonical city strings,340249,102359,340249,Trim/case-fold and map aliases to the four canonical cities; confirm against store dimension.
+UTC-stamped timestamps,340249,102224,340249,Convert explicit Z timestamps from UTC to Asia/Kolkata; parse naive app timestamps as IST.
+Naive IST timestamps,340249,238025,340249,Treat the app's timestamps without a timezone suffix as IST; do not shift them.
+Night/day classification changes from UTC conversion,102224,17710,102224,Classify 00:00-04:00 only after converting UTC rows to IST; treating the raw UTC clock as local would misclassify these rows.
+Test orders,336547,900,335647,Raw flags: 917; 900 unique order IDs remain after deduplication and are removed.
+Refund rows (negative GMV),340249,10128,10005,"Deduplicate refund IDs separately; preserve signed negative GMV, strip -R to link to delivered order, and include refunds in net GMV/refund rate."
+Missing delivered_minutes,340249,18921,0,All missing delivery-minute values are on non-delivered rows; no delivered order is imputed or dropped for this field.
+Cancelled rows,8793,132,8661,"8,691 unique cancelled rows after deduplication; exclude 30 test rows and all remaining cancellations."
+Non-delivered rows after deduplication and test removal,335647,18666,316981,"Retain delivered rows only. 10,005 unique negative refund rows are linked to delivered orders by removing the -R suffix and used for net GMV/refund metrics."
+Delivered rows,321328,4347,316981,"317,851 unique delivered orders after deduplication; remove 870 test orders. Final clean delivered population across all 16 weeks."

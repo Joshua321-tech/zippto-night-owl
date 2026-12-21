@@ -1,0 +1,3 @@
+has_night_order,assigned_users,day_orders_per_user,day_gmv_per_user,cohort
+False,33032,3.437303221118915,1978.0212672559942,No night order
+True,8968,3.4391168599464765,1976.5446788581623,At least one night order
